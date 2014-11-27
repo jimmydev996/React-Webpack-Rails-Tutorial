@@ -1,5 +1,6 @@
 var webpack = require("webpack");
 var path = require("path");
+
 module.exports = {
   devtool: "eval-source-map",
 
@@ -18,10 +19,6 @@ module.exports = {
   plugins: [
     new webpack.HotModuleReplacementPlugin()
   ],
-  // In case you wanted to load jQuery from the CDN, this is how you would do it:
-  // externals: {
-  //   jquery: "var jQuery"
-  // },
   resolve: {
     root: [ path.join(__dirname, "scripts"), path.join(__dirname, "assets/javascripts"),
             path.join(__dirname, "assets/stylesheets") ],
