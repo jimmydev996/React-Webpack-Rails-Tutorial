@@ -5,11 +5,13 @@ const webpack = require('webpack');
 
 const config = require('./webpack.client.base.config');
 
+const hotPort = process.env.HOT_PORT || 4000;
+
 config.entry.vendor.push('bootstrap-loader');
 config.entry.app.push(
 
   // Webpack dev server
-  'webpack-dev-server/client?http://localhost:4000',
+  'webpack-dev-server/client?http://localhost:' + hotPort,
   'webpack/hot/dev-server'
 );
 
